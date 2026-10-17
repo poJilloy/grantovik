@@ -32,7 +32,11 @@ A GUI wrapper for a TF2 promotional [distribution script](https://gist.github.co
 
 ## Running
 
-Download the [latest release](https://github.com/poJilloy/grantovik/releases), put it anywhere on your disk. Open up a terminal in the directory you have this program in, and use `python3 grantovik.py` to run the program.
+```
+git clone https://github.com/poJilloy/grantovik.git
+cd grantovik
+python3 grantovik.py
+```
 
 ## Usage
 
