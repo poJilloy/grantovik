@@ -32,7 +32,7 @@ A GUI wrapper for a TF2 promotional [distribution script](https://gist.github.co
 
 ## Running
 
-```
+```bash
 git clone https://github.com/poJilloy/grantovik.git
 cd grantovik
 python3 grantovik.py
