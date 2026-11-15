@@ -1,6 +1,5 @@
 # grantovik
-A GUI wrapper for a TF2 promotional [distribution script](https://gist.github.com/BenjaminSchaaf/e65c9dbccf32d49c23d97d94b61b95da), originally made by Benjamin Schaaf.
-
+An enhanced GUI tool for distributing TF2 promotional items, based on the original [script](https://gist.github.com/BenjaminSchaaf/e65c9dbccf32d49c23d97d94b61b95da) by Benjamin Schaaf
 ## Installation
 
 1. Install requests module:
